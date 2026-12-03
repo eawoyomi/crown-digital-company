@@ -54,6 +54,18 @@
     </script>
 
     <link rel="stylesheet" href="styles.css">
+    <style>
+      .free-tools { margin-top: clamp(28px,5vw,56px); }
+      .free-tools h2 { color: var(--cyan); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .85rem; }
+      .free-tools-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .7rem; }
+      .free-tools-grid a { display: grid; gap: .3rem; align-content: start; padding: .92rem 1.15rem; border: 1px solid var(--line); background: rgba(3,16,30,.62); }
+      .free-tools-grid a:hover,.free-tools-grid a:focus-visible { border-color: var(--cyan); }
+      .free-tools-grid a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+      .free-tools-grid strong { color: var(--ice); font-size: 1rem; }
+      .free-tools-grid span { color: #b5cbd9; font-size: .875rem; line-height: 1.45; }
+      @media(max-width:640px) { .free-tools-grid { grid-template-columns: 1fr; } }
+    </style>
+
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -116,6 +128,14 @@
             <span aria-hidden="true">38.0421° N / 86.1275° W</span>
           </figcaption>
         </figure>
+      </section>
+
+      <section id="free-website-tools" class="free-tools" aria-labelledby="free-tools-heading">
+        <h2 id="free-tools-heading">Free Website Tools</h2>
+        <div class="free-tools-grid">
+          <a href="/tools/#website-review"><strong>Review my website</strong><span>Run a mobile speed check with Google or ask for a personal review.</span></a>
+          <a href="/tools/#domain-check"><strong>Check a domain name</strong><span>See if a name is already registered before you start a project.</span></a>
+        </div>
       </section>
 
       <footer class="site-footer reveal reveal--five">
