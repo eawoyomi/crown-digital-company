@@ -523,3 +523,5 @@ h1 em {
 
   .reveal { opacity: 1; filter: none; }
 }
+
+.skip-link{position:fixed;top:12px;left:12px;z-index:10000;padding:12px 16px;background:#fff;color:#07111f;font-weight:700;border-radius:6px;transform:translateY(-200%);text-decoration:underline}.skip-link:focus{transform:translateY(0);outline:3px solid #bf9c58;outline-offset:3px}
